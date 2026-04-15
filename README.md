@@ -34,16 +34,27 @@ Future Improvements
 * Order history and analytics
 * Notification system
 
-Author
-
+Author-
 Aryan Bhandari
+
+
+
+
 <img width="1907" height="897" alt="Screenshot 2026-04-15 131723" src="https://github.com/user-attachments/assets/efa3d9cc-d941-4daa-a81b-b16bea5d0cfd" />
+
+
 
 <img width="1920" height="1080" alt="Screenshot 2026-04-15 131526" src="https://github.com/user-attachments/assets/a7fc08ba-60df-4cb0-92f9-10ca1e8bcde7" />
 
+
+
 <img width="1276" height="531" alt="Screenshot 2026-04-15 131504" src="https://github.com/user-attachments/assets/8bf3c354-1f58-4c38-bbb9-b74c1d95d83e" />
 
+
+
 <img width="1920" height="1080" alt="Screenshot 2026-04-15 131452" src="https://github.com/user-attachments/assets/a71727a1-3f80-40b0-8981-890a8ba75f72" />
+
+
 
 <img width="408" height="390" alt="Screenshot 2026-04-15 131424" src="https://github.com/user-attachments/assets/4c763d0e-448c-42b9-8d00-b2c588787b92" />
 
