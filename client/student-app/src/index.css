@@ -1,0 +1,50 @@
+/* Import Google Fonts: Montserrat for headings, Poppins for body */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@400;500;600&display=swap');
+
+/* === Light Theme (Default) === */
+:root {
+  --primary-gradient: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  --primary-color: #667eea;
+  --background-color: #f8f9fa;
+  --card-background: #ffffff;
+  --text-color: #212529;
+  --text-color-light: #6c757d;
+  --shadow-color: rgba(102, 126, 234, 0.15);
+  --border-color: #e9ecef;
+
+  /* Status Colors */
+  --status-open-bg: #d1fae5;
+  --status-open-text: #065f46;
+  --status-closed-bg: #fee2e2;
+  --status-closed-text: #991b1b;
+}
+
+/* === Dark Theme === */
+body.dark-theme {
+  --primary-gradient: linear-gradient(90deg, #a78bfa 0%, #ec4899 100%);
+  --primary-color: #a78bfa;
+  --background-color: #111827;
+  --card-background: #1f2937;
+  --text-color: #f9fafb;
+  --text-color-light: #9ca3af;
+  --shadow-color: rgba(0, 0, 0, 0.2);
+  --border-color: #374151;
+
+  /* Status Colors for Dark Mode */
+  --status-open-bg: rgba(16, 185, 129, 0.2);
+  --status-open-text: #10b981;
+  --status-closed-bg: rgba(239, 68, 68, 0.2);
+  --status-closed-text: #ef4444;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Montserrat', sans-serif;
+}
